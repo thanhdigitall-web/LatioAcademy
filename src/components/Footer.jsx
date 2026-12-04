@@ -59,8 +59,9 @@ const Footer = () => {
           <p className="footer-company-name">{company.legalName}</p>
           <p>
             Mã số doanh nghiệp: {company.taxCode || <Missing label="mã số doanh nghiệp" />}
-            {' - '}do {company.taxIssuedBy || <Missing label="cơ quan cấp" />} cấp ngày{' '}
-            {company.taxIssuedDate || <Missing label="ngày cấp" />}
+            {company.taxIssuedBy && company.taxIssuedDate
+              ? ` - do ${company.taxIssuedBy} cấp ngày ${company.taxIssuedDate}`
+              : ''}
           </p>
           <p>Địa chỉ: {company.address}</p>
           <p>Điện thoại: {company.phone} - Email: {company.email}</p>

@@ -3,10 +3,10 @@
 // PHẢI điền đủ trước khi đưa lên production và nộp hồ sơ thông báo nền tảng TMĐT.
 
 export const company = {
-  legalName: 'CÔNG TY TNHH TRUYỀN THÔNG & CÔNG NGHỆ LATIO',
+  legalName: 'CÔNG TY TNHH TRUYỀN THÔNG VÀ CÔNG NGHỆ LATIO',
   brand: 'LATIO Academy',
-  taxCode: '', // Mã số doanh nghiệp / mã số thuế
-  taxIssuedBy: '', // Cơ quan cấp GCN ĐKDN
+  taxCode: '0402199339', // Mã số doanh nghiệp / mã số thuế
+  taxIssuedBy: '', // Cơ quan cấp GCN ĐKDN (không bắt buộc, bỏ trống thì không hiển thị)
   taxIssuedDate: '', // Ngày cấp lần đầu, ví dụ '01/01/2020'
   address: '86 Đoàn Văn Cừ, phường Hòa Khánh, thành phố Đà Nẵng',
   phone: '0868 651 224',
@@ -15,8 +15,8 @@ export const company = {
   facebook: 'https://www.facebook.com/latioacademy',
   email: 'latiodigital@gmail.com',
   workingHours: '8:30 - 18:00 các ngày làm việc',
-  contentOwner: '', // Người chịu trách nhiệm quản lý nội dung
-  complaintOwner: '', // Đầu mối giải quyết khiếu nại (họ tên, chức danh)
+  contentOwner: 'Lê Văn Thạnh - Giám đốc', // Người chịu trách nhiệm quản lý nội dung
+  complaintOwner: 'Lê Văn Thạnh - Giám đốc', // Đầu mối giải quyết khiếu nại (họ tên, chức danh)
   bank: {
     accountNumber: '',
     bankName: '',
