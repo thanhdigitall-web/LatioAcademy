@@ -7,6 +7,7 @@ import CoursesPage from './pages/CoursesPage';
 import ContactPage from './pages/ContactPage';
 import InstructorsPage from './pages/InstructorsPage';
 import AdminPage from './pages/AdminPage';
+import PolicyPage, { policyPaths } from './pages/PolicyPage';
 import ScrollToTop from './components/ScrollToTop';
 import FloatingContact from './components/FloatingContact';
 
@@ -55,6 +56,9 @@ const AppContent = () => {
               <Route path="/courses" element={<CoursesPage />} />
               <Route path="/contact" element={<ContactPage />} />
               <Route path="/instructors" element={<InstructorsPage />} />
+              {policyPaths.map((path) => (
+                <Route key={path} path={path} element={<PolicyPage />} />
+              ))}
             </Routes>
           </MainLayout>
         }

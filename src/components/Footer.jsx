@@ -1,5 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { company, policyLinks } from '../data/company';
+
+const Missing = ({ label }) => <mark className="policy-missing">[Cần bổ sung: {label}]</mark>;
 
 const Footer = () => {
   return (
@@ -30,7 +33,7 @@ const Footer = () => {
               <ul>
                 <li><i className="ph ph-phone"></i> 0868 651 224</li>
                 <li><i className="ph ph-envelope"></i> latiodigital@gmail.com</li>
-                <li><i className="ph ph-map-pin"></i> 86 Đoàn Văn Cừ, Đà Nẵng</li>
+                <li><i className="ph ph-map-pin"></i> {company.address}</li>
               </ul>
             </div>
             
@@ -52,11 +55,27 @@ const Footer = () => {
           </div>
         </div>
         
+        <div className="footer-company">
+          <p className="footer-company-name">{company.legalName}</p>
+          <p>
+            Mã số doanh nghiệp: {company.taxCode || <Missing label="mã số doanh nghiệp" />}
+            {' - '}do {company.taxIssuedBy || <Missing label="cơ quan cấp" />} cấp ngày{' '}
+            {company.taxIssuedDate || <Missing label="ngày cấp" />}
+          </p>
+          <p>Địa chỉ: {company.address}</p>
+          <p>Điện thoại: {company.phone} - Email: {company.email}</p>
+          <p>
+            Người chịu trách nhiệm quản lý nội dung:{' '}
+            {company.contentOwner || <Missing label="họ tên" />}
+          </p>
+        </div>
+
         <div className="footer-bottom">
-          <p>&copy; LATIO Academy</p>
+          <p>&copy; {new Date().getFullYear()} LATIO Academy</p>
           <div className="footer-legal">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a>
+            {policyLinks.map((link) => (
+              <Link key={link.to} to={link.to}>{link.label}</Link>
+            ))}
           </div>
         </div>
       </div>
