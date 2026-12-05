@@ -201,8 +201,8 @@ const Payment = () => (
           <li>Chủ tài khoản: {company.legalName}</li>
           <li>Số tài khoản: <V value={company.bank.accountNumber} label="số tài khoản" /></li>
           <li>
-            Ngân hàng: <V value={company.bank.bankName} label="tên ngân hàng" /> - Chi nhánh{' '}
-            <V value={company.bank.branch} label="chi nhánh" />
+            Ngân hàng: <V value={company.bank.bankName} label="tên ngân hàng" />
+            {company.bank.branch ? ` - Chi nhánh ${company.bank.branch}` : ''}
           </li>
           <li>Nội dung chuyển khoản: Họ tên - Số điện thoại - Tên khóa học</li>
         </ul>

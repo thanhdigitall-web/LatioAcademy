@@ -18,8 +18,9 @@ export const company = {
   contentOwner: 'Lê Văn Thạnh - Giám đốc', // Người chịu trách nhiệm quản lý nội dung
   complaintOwner: 'Lê Văn Thạnh - Giám đốc', // Đầu mối giải quyết khiếu nại (họ tên, chức danh)
   bank: {
-    accountNumber: '',
-    bankName: '',
+    // Tài khoản công ty đã khai trong hồ sơ latio.vn được Sở Công Thương Đà Nẵng xác nhận 25/11/2026.
+    accountNumber: '133398888',
+    bankName: 'Ngân hàng TMCP Quân đội (MB Bank)',
     branch: '',
   },
 };
