@@ -9,6 +9,7 @@ import InstructorsPage from './pages/InstructorsPage';
 import AdminPage from './pages/AdminPage';
 import PolicyPage, { policyPaths } from './pages/PolicyPage';
 import ScrollToTop from './components/ScrollToTop';
+import SeoCanonical from './components/SeoCanonical';
 import FloatingContact from './components/FloatingContact';
 
 const MainLayout = ({ children }) => {
@@ -71,6 +72,7 @@ const App = () => {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <SeoCanonical />
       <AppContent />
     </BrowserRouter>
   );
