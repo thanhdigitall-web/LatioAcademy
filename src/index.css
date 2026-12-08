@@ -5398,6 +5398,25 @@ h1, h2, h3, .font-brand {
   line-height: 1.7;
 }
 
+.footer-company {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+
+.footer-bct-badge {
+  display: inline-block;
+  flex-shrink: 0;
+  line-height: 0;
+}
+
+.footer-bct-badge img {
+  width: 160px;
+  height: auto;
+}
+
 .footer-company-name {
   color: #121212;
   font-weight: 700;

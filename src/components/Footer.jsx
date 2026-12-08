@@ -56,6 +56,7 @@ const Footer = () => {
         </div>
         
         <div className="footer-company">
+          <div className="footer-company-info">
           <p className="footer-company-name">{company.legalName}</p>
           <p>
             Mã số doanh nghiệp: {company.taxCode || <Missing label="mã số doanh nghiệp" />}
@@ -69,6 +70,21 @@ const Footer = () => {
             Người chịu trách nhiệm quản lý nội dung:{' '}
             {company.contentOwner || <Missing label="họ tên" />}
           </p>
+          </div>
+          <a
+            className="footer-bct-badge"
+            href="https://online.gov.vn/nen-tang/06de005e-7efa-44c8-93b7-f0e41d1a22c8"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Đã thông báo Bộ Công Thương"
+          >
+            <img
+              src="https://fileserver.online.gov.vn/uploads/Resources/iconxacnhan/DaThongBao.png"
+              alt="Đã thông báo Bộ Công Thương"
+              width="160"
+              loading="lazy"
+            />
+          </a>
         </div>
 
         <div className="footer-bottom">
