@@ -57,22 +57,38 @@ const Footer = () => {
         
         <div className="footer-company">
           <div className="footer-company-info">
-          <p className="footer-company-name">{company.legalName}</p>
-          <p>
-            Mã số doanh nghiệp: {company.taxCode || <Missing label="mã số doanh nghiệp" />}
-            {company.taxIssuedBy && company.taxIssuedDate
-              ? ` - do ${company.taxIssuedBy} cấp ngày ${company.taxIssuedDate}`
-              : ''}
-          </p>
-          <p>Địa chỉ: {company.address}</p>
-          <p>Điện thoại: {company.phone} - Email: {company.email}</p>
-          <p>
-            Người chịu trách nhiệm quản lý nội dung:{' '}
-            {company.contentOwner || <Missing label="họ tên" />}
-          </p>
+            <p className="footer-company-name">{company.legalName}</p>
+            <dl className="footer-company-grid">
+              <div>
+                <dt>Mã số doanh nghiệp</dt>
+                <dd>
+                  {company.taxCode || <Missing label="mã số doanh nghiệp" />}
+                  {company.taxIssuedBy && company.taxIssuedDate
+                    ? ` - do ${company.taxIssuedBy} cấp ngày ${company.taxIssuedDate}`
+                    : ''}
+                </dd>
+              </div>
+              <div>
+                <dt>Điện thoại</dt>
+                <dd>{company.phone}</dd>
+              </div>
+              <div>
+                <dt>Địa chỉ</dt>
+                <dd>{company.address}</dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd>{company.email}</dd>
+              </div>
+              <div className="footer-company-wide">
+                <dt>Người chịu trách nhiệm quản lý nội dung</dt>
+                <dd>{company.contentOwner || <Missing label="họ tên" />}</dd>
+              </div>
+            </dl>
           </div>
+
           <a
-            className="footer-bct-badge"
+            className="footer-bct"
             href="https://online.gov.vn/nen-tang/06de005e-7efa-44c8-93b7-f0e41d1a22c8"
             target="_blank"
             rel="noopener noreferrer"
@@ -81,9 +97,13 @@ const Footer = () => {
             <img
               src="https://fileserver.online.gov.vn/uploads/Resources/iconxacnhan/DaThongBao.png"
               alt="Đã thông báo Bộ Công Thương"
-              width="160"
+              width="150"
               loading="lazy"
             />
+            <span className="footer-bct-note">
+              Website đã thông báo với Bộ Công Thương
+              <small>Tra cứu tại online.gov.vn</small>
+            </span>
           </a>
         </div>
 
