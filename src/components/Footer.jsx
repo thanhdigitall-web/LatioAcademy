@@ -58,33 +58,24 @@ const Footer = () => {
         <div className="footer-company">
           <div className="footer-company-info">
             <p className="footer-company-name">{company.legalName}</p>
-            <dl className="footer-company-grid">
-              <div>
-                <dt>Mã số doanh nghiệp</dt>
-                <dd>
-                  {company.taxCode || <Missing label="mã số doanh nghiệp" />}
-                  {company.taxIssuedBy && company.taxIssuedDate
-                    ? ` - do ${company.taxIssuedBy} cấp ngày ${company.taxIssuedDate}`
-                    : ''}
-                </dd>
-              </div>
-              <div>
-                <dt>Điện thoại</dt>
-                <dd>{company.phone}</dd>
-              </div>
-              <div>
-                <dt>Địa chỉ</dt>
-                <dd>{company.address}</dd>
-              </div>
-              <div>
-                <dt>Email</dt>
-                <dd>{company.email}</dd>
-              </div>
-              <div className="footer-company-wide">
-                <dt>Người chịu trách nhiệm quản lý nội dung</dt>
-                <dd>{company.contentOwner || <Missing label="họ tên" />}</dd>
-              </div>
-            </dl>
+            <ul className="footer-company-meta">
+              <li>
+                <i className="ph ph-identification-card"></i>
+                <span>MST: {company.taxCode || <Missing label="mã số doanh nghiệp" />}</span>
+              </li>
+              <li>
+                <i className="ph ph-phone"></i>
+                <a href={company.phoneHref}>{company.phone}</a>
+              </li>
+              <li>
+                <i className="ph ph-envelope"></i>
+                <a href={`mailto:${company.email}`}>{company.email}</a>
+              </li>
+              <li className="footer-company-meta-wide">
+                <i className="ph ph-map-pin"></i>
+                <span>{company.address}</span>
+              </li>
+            </ul>
           </div>
 
           <a
@@ -97,13 +88,10 @@ const Footer = () => {
             <img
               src="https://fileserver.online.gov.vn/uploads/Resources/iconxacnhan/DaThongBao.png"
               alt="Đã thông báo Bộ Công Thương"
-              width="150"
+              width="140"
               loading="lazy"
             />
-            <span className="footer-bct-note">
-              Website đã thông báo với Bộ Công Thương
-              <small>Tra cứu tại online.gov.vn</small>
-            </span>
+            <span className="footer-bct-note">Tra cứu tại online.gov.vn</span>
           </a>
         </div>
 
